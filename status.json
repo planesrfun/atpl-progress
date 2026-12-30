@@ -494,8 +494,8 @@
     "last_progress_utc": null
   },
   "overall": {
-    "total": 7469,
-    "verified": 1648
+    "total": 7485,
+    "verified": 1664
   },
   "air_law": {
     "total": 292,
@@ -708,12 +708,12 @@
     },
     {
       "name": "IFR Comms",
-      "total": 94,
-      "verified": 94,
+      "total": 110,
+      "verified": 110,
       "needs_review": 0,
       "unavailable": 0,
       "pending": 0
     }
   ],
-  "published_at": "2026-12-30T14:44:07Z"
+  "published_at": "2026-12-30T14:48:08Z"
 }
